@@ -1,0 +1,4 @@
+streamlit
+biopython
+scikit-learn
+nltk
